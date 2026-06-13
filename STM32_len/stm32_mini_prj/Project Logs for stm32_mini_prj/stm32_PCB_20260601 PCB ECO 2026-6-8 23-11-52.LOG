@@ -1,0 +1,40 @@
+Removed Pin From Net: NetName=VCC5V Pin=U2-1
+Removed Pin From Net: NetName=GND Pin=U2-2
+Removed Pin From Net: NetName=VCC5V Pin=U2-3
+Removed Pin From Net: NetName=NetC15_2 Pin=U2-4
+Removed Pin From Net: NetName=VCC3.3 Pin=U2-5
+Removed Member From Class: ClassName=stm32_sheet Member=U2
+Added Component: Designator=U?(SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL)
+Add component (AddParameter): Name = "AddInBom"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ConvertToPcb"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://item.szlcsc.com/datasheet/RT9193-33GB/16332.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Features"; Value = "使能控制；过流保护；噪声旁路端子；输出放电；热关断"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "FootprintName"; Value = "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "3.3V 300mA 5.5V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "RICHTEK(立锜)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ManufacturerPart"; Value = "RT9193-33GB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelId"; Value = "0a2a1b8f50944f73965918ad6e5fe167"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelName"; Value = "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ModelTransform"; Value = "118.60433,114.173,0,90,0,0,0.0005,0.0005,0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Noise"; Value = "100uVrms"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Outputs"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature"; Value = "-40℃~+125℃@(Tj)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Configuration"; Value = "正极"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current"; Value = "300mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Type"; Value = "固定"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Voltage"; Value = "3.3V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Supply Rejection Ratio (PSRR)"; Value = "-50dB@(10kHz)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "standby current"; Value = "90uA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SOT-23-5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SupplierPart"; Value = "C15651"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "RT9193-33GB"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage - Supply"; Value = "5.5V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Dropout"; Value = "220mV@(300mA)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC5V Pin=U?-1
+Added Pin To Net: NetName=GND Pin=U?-2
+Added Pin To Net: NetName=VCC5V Pin=U?-3
+Added Pin To Net: NetName=NetC15_2 Pin=U?-4
+Added Pin To Net: NetName=VCC3.3 Pin=U?-5
+Added Member To Class: ClassName=stm32_sheet Member=Component U? rt9193-33gb

@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=VCC5V Pin=U1-7
+Added Pin To Net: NetName=VCC3.3 Pin=C5-1
+Added Pin To Net: NetName=VCC3.3 Pin=U1-7
+Added Pin To Net: NetName=VCC3.3 Pin=U1-10
+Added Member To Class: ClassName=stm32_sheet Member=Component C14 1uF (105) 10% 50V
+Added Member To Class: ClassName=stm32_sheet Member=Component C16 100nF(104) 10% 50V
+Added Member To Class: ClassName=stm32_sheet Member=Component R6 10K¦¸ (1002) ¡À1%
+Added Member To Class: ClassName=stm32_sheet Member=Component R7 10K¦¸ (1002) ¡À1%
+Added Member To Class: ClassName=stm32_sheet Member=Component U1 ch340e
+Added Member To Class: ClassName=stm32_sheet Member=Component U3 stm32f103ret6
+Added Room: Name=stm32_sheet

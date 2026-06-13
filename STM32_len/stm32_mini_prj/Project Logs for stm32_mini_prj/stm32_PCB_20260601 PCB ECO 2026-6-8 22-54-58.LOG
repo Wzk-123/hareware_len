@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=USB_D- Pin=U1-1
+Removed Pin From Net: NetName=USB_D+ Pin=U1-2
+Added Pin To Net: NetName=USB_D+ Pin=U1-1
+Added Pin To Net: NetName=USB_D- Pin=U1-2
+Added Room: Name=stm32_sheet
